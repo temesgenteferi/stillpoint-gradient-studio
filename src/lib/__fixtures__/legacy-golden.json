@@ -1,0 +1,1422 @@
+[
+  {
+    "preset": "morning-sky",
+    "variant": "default",
+    "state": {
+      "id": "morning-sky",
+      "name": "Morning sky",
+      "note": "Hero background",
+      "usage": "light",
+      "type": "linear",
+      "angle": 180,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#B9D3EC",
+          0
+        ],
+        [
+          "#DCE9F5",
+          40
+        ],
+        [
+          "#F7F8F8",
+          80
+        ],
+        [
+          "#ECE6DE",
+          100
+        ]
+      ],
+      "shape": "banner",
+      "w": 1920,
+      "h": 1080,
+      "radius": 0,
+      "avatarBg": "#F7F8F8"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1920\" height=\"1080\" viewBox=\"0 0 1920 1080\"><defs><linearGradient id=\"sp-morning-sky\" gradientUnits=\"userSpaceOnUse\" x1=\"960\" y1=\"0\" x2=\"960\" y2=\"1080\"><stop offset=\"0\" stop-color=\"#B9D3EC\"/><stop offset=\"0.4\" stop-color=\"#DCE9F5\"/><stop offset=\"0.8\" stop-color=\"#F7F8F8\"/><stop offset=\"1\" stop-color=\"#ECE6DE\"/></linearGradient></defs><rect width=\"1920\" height=\"1080\" fill=\"url(#sp-morning-sky)\"/></svg>",
+    "css": ":root {\n  --sp-morning-sky: linear-gradient(180deg, #B9D3EC 0%, #DCE9F5 40%, #F7F8F8 80%, #ECE6DE 100%);\n}\n\n.morning-sky {\n  background: var(--sp-morning-sky);\n}",
+    "gradient": "linear-gradient(180deg, #B9D3EC 0%, #DCE9F5 40%, #F7F8F8 80%, #ECE6DE 100%)"
+  },
+  {
+    "preset": "morning-sky",
+    "variant": "avatar-400",
+    "state": {
+      "id": "morning-sky",
+      "name": "Morning sky",
+      "note": "Hero background",
+      "usage": "light",
+      "type": "linear",
+      "angle": 180,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#B9D3EC",
+          0
+        ],
+        [
+          "#DCE9F5",
+          40
+        ],
+        [
+          "#F7F8F8",
+          80
+        ],
+        [
+          "#ECE6DE",
+          100
+        ]
+      ],
+      "shape": "avatar",
+      "w": 400,
+      "h": 400,
+      "radius": 0,
+      "avatarBg": "#F7F8F8"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 400 400\"><defs><linearGradient id=\"sp-morning-sky\" gradientUnits=\"userSpaceOnUse\" x1=\"200\" y1=\"114\" x2=\"200\" y2=\"286\"><stop offset=\"0\" stop-color=\"#B9D3EC\"/><stop offset=\"0.4\" stop-color=\"#DCE9F5\"/><stop offset=\"0.8\" stop-color=\"#F7F8F8\"/><stop offset=\"1\" stop-color=\"#ECE6DE\"/></linearGradient></defs><circle cx=\"200\" cy=\"200\" r=\"200\" fill=\"#F7F8F8\"/><circle cx=\"200\" cy=\"200\" r=\"86\" fill=\"url(#sp-morning-sky)\"/></svg>",
+    "css": ":root {\n  --sp-morning-sky: linear-gradient(180deg, #B9D3EC 0%, #DCE9F5 40%, #F7F8F8 80%, #ECE6DE 100%);\n}\n\n.morning-sky-avatar {\n  width: 400px;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: #F7F8F8;\n  display: grid;\n  place-items: center;\n}\n.morning-sky-avatar::after {\n  content: \"\";\n  width: 43%;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: var(--sp-morning-sky);\n}",
+    "gradient": "linear-gradient(180deg, #B9D3EC 0%, #DCE9F5 40%, #F7F8F8 80%, #ECE6DE 100%)"
+  },
+  {
+    "preset": "morning-sky",
+    "variant": "banner-1200x630-r24",
+    "state": {
+      "id": "morning-sky",
+      "name": "Morning sky",
+      "note": "Hero background",
+      "usage": "light",
+      "type": "linear",
+      "angle": 180,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#B9D3EC",
+          0
+        ],
+        [
+          "#DCE9F5",
+          40
+        ],
+        [
+          "#F7F8F8",
+          80
+        ],
+        [
+          "#ECE6DE",
+          100
+        ]
+      ],
+      "shape": "banner",
+      "w": 1200,
+      "h": 630,
+      "radius": 24,
+      "avatarBg": "#F7F8F8"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"630\" viewBox=\"0 0 1200 630\"><defs><linearGradient id=\"sp-morning-sky\" gradientUnits=\"userSpaceOnUse\" x1=\"600\" y1=\"0\" x2=\"600\" y2=\"630\"><stop offset=\"0\" stop-color=\"#B9D3EC\"/><stop offset=\"0.4\" stop-color=\"#DCE9F5\"/><stop offset=\"0.8\" stop-color=\"#F7F8F8\"/><stop offset=\"1\" stop-color=\"#ECE6DE\"/></linearGradient></defs><rect width=\"1200\" height=\"630\" rx=\"24\" fill=\"url(#sp-morning-sky)\"/></svg>",
+    "css": ":root {\n  --sp-morning-sky: linear-gradient(180deg, #B9D3EC 0%, #DCE9F5 40%, #F7F8F8 80%, #ECE6DE 100%);\n}\n\n.morning-sky {\n  background: var(--sp-morning-sky);\n  border-radius: 24px;\n}",
+    "gradient": "linear-gradient(180deg, #B9D3EC 0%, #DCE9F5 40%, #F7F8F8 80%, #ECE6DE 100%)"
+  },
+  {
+    "preset": "morning-sky",
+    "variant": "dot-180",
+    "state": {
+      "id": "morning-sky",
+      "name": "Morning sky",
+      "note": "Hero background",
+      "usage": "light",
+      "type": "linear",
+      "angle": 180,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#B9D3EC",
+          0
+        ],
+        [
+          "#DCE9F5",
+          40
+        ],
+        [
+          "#F7F8F8",
+          80
+        ],
+        [
+          "#ECE6DE",
+          100
+        ]
+      ],
+      "shape": "dot",
+      "w": 180,
+      "h": 180,
+      "radius": 0,
+      "avatarBg": "#F7F8F8"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"180\" height=\"180\" viewBox=\"0 0 180 180\"><defs><linearGradient id=\"sp-morning-sky\" gradientUnits=\"userSpaceOnUse\" x1=\"90\" y1=\"0\" x2=\"90\" y2=\"180\"><stop offset=\"0\" stop-color=\"#B9D3EC\"/><stop offset=\"0.4\" stop-color=\"#DCE9F5\"/><stop offset=\"0.8\" stop-color=\"#F7F8F8\"/><stop offset=\"1\" stop-color=\"#ECE6DE\"/></linearGradient></defs><circle cx=\"90\" cy=\"90\" r=\"90\" fill=\"url(#sp-morning-sky)\"/></svg>",
+    "css": ":root {\n  --sp-morning-sky: linear-gradient(180deg, #B9D3EC 0%, #DCE9F5 40%, #F7F8F8 80%, #ECE6DE 100%);\n}\n\n.morning-sky {\n  width: 180px;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: var(--sp-morning-sky);\n}",
+    "gradient": "linear-gradient(180deg, #B9D3EC 0%, #DCE9F5 40%, #F7F8F8 80%, #ECE6DE 100%)"
+  },
+  {
+    "preset": "morning-sky",
+    "variant": "angle-37",
+    "state": {
+      "id": "morning-sky",
+      "name": "Morning sky",
+      "note": "Hero background",
+      "usage": "light",
+      "type": "linear",
+      "angle": 37,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#B9D3EC",
+          0
+        ],
+        [
+          "#DCE9F5",
+          40
+        ],
+        [
+          "#F7F8F8",
+          80
+        ],
+        [
+          "#ECE6DE",
+          100
+        ]
+      ],
+      "shape": "banner",
+      "w": 1920,
+      "h": 1080,
+      "radius": 0,
+      "avatarBg": "#F7F8F8"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1920\" height=\"1080\" viewBox=\"0 0 1920 1080\"><defs><linearGradient id=\"sp-morning-sky\" gradientUnits=\"userSpaceOnUse\" x1=\"352.77\" y1=\"1345.83\" x2=\"1567.23\" y2=\"-265.83\"><stop offset=\"0\" stop-color=\"#B9D3EC\"/><stop offset=\"0.4\" stop-color=\"#DCE9F5\"/><stop offset=\"0.8\" stop-color=\"#F7F8F8\"/><stop offset=\"1\" stop-color=\"#ECE6DE\"/></linearGradient></defs><rect width=\"1920\" height=\"1080\" fill=\"url(#sp-morning-sky)\"/></svg>",
+    "css": ":root {\n  --sp-morning-sky: linear-gradient(37deg, #B9D3EC 0%, #DCE9F5 40%, #F7F8F8 80%, #ECE6DE 100%);\n}\n\n.morning-sky {\n  background: var(--sp-morning-sky);\n}",
+    "gradient": "linear-gradient(37deg, #B9D3EC 0%, #DCE9F5 40%, #F7F8F8 80%, #ECE6DE 100%)"
+  },
+  {
+    "preset": "pricing-haze",
+    "variant": "default",
+    "state": {
+      "id": "pricing-haze",
+      "name": "Pricing haze",
+      "note": "Soft section band",
+      "usage": "light",
+      "type": "linear",
+      "angle": 180,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#DCE9F5",
+          0
+        ],
+        [
+          "#EAF1F8",
+          30
+        ],
+        [
+          "#F7F8F8",
+          62
+        ]
+      ],
+      "shape": "banner",
+      "w": 1920,
+      "h": 1080,
+      "radius": 0,
+      "avatarBg": "#F7F8F8"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1920\" height=\"1080\" viewBox=\"0 0 1920 1080\"><defs><linearGradient id=\"sp-pricing-haze\" gradientUnits=\"userSpaceOnUse\" x1=\"960\" y1=\"0\" x2=\"960\" y2=\"1080\"><stop offset=\"0\" stop-color=\"#DCE9F5\"/><stop offset=\"0.3\" stop-color=\"#EAF1F8\"/><stop offset=\"0.62\" stop-color=\"#F7F8F8\"/></linearGradient></defs><rect width=\"1920\" height=\"1080\" fill=\"url(#sp-pricing-haze)\"/></svg>",
+    "css": ":root {\n  --sp-pricing-haze: linear-gradient(180deg, #DCE9F5 0%, #EAF1F8 30%, #F7F8F8 62%);\n}\n\n.pricing-haze {\n  background: var(--sp-pricing-haze);\n}",
+    "gradient": "linear-gradient(180deg, #DCE9F5 0%, #EAF1F8 30%, #F7F8F8 62%)"
+  },
+  {
+    "preset": "pricing-haze",
+    "variant": "avatar-400",
+    "state": {
+      "id": "pricing-haze",
+      "name": "Pricing haze",
+      "note": "Soft section band",
+      "usage": "light",
+      "type": "linear",
+      "angle": 180,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#DCE9F5",
+          0
+        ],
+        [
+          "#EAF1F8",
+          30
+        ],
+        [
+          "#F7F8F8",
+          62
+        ]
+      ],
+      "shape": "avatar",
+      "w": 400,
+      "h": 400,
+      "radius": 0,
+      "avatarBg": "#F7F8F8"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 400 400\"><defs><linearGradient id=\"sp-pricing-haze\" gradientUnits=\"userSpaceOnUse\" x1=\"200\" y1=\"114\" x2=\"200\" y2=\"286\"><stop offset=\"0\" stop-color=\"#DCE9F5\"/><stop offset=\"0.3\" stop-color=\"#EAF1F8\"/><stop offset=\"0.62\" stop-color=\"#F7F8F8\"/></linearGradient></defs><circle cx=\"200\" cy=\"200\" r=\"200\" fill=\"#F7F8F8\"/><circle cx=\"200\" cy=\"200\" r=\"86\" fill=\"url(#sp-pricing-haze)\"/></svg>",
+    "css": ":root {\n  --sp-pricing-haze: linear-gradient(180deg, #DCE9F5 0%, #EAF1F8 30%, #F7F8F8 62%);\n}\n\n.pricing-haze-avatar {\n  width: 400px;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: #F7F8F8;\n  display: grid;\n  place-items: center;\n}\n.pricing-haze-avatar::after {\n  content: \"\";\n  width: 43%;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: var(--sp-pricing-haze);\n}",
+    "gradient": "linear-gradient(180deg, #DCE9F5 0%, #EAF1F8 30%, #F7F8F8 62%)"
+  },
+  {
+    "preset": "pricing-haze",
+    "variant": "banner-1200x630-r24",
+    "state": {
+      "id": "pricing-haze",
+      "name": "Pricing haze",
+      "note": "Soft section band",
+      "usage": "light",
+      "type": "linear",
+      "angle": 180,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#DCE9F5",
+          0
+        ],
+        [
+          "#EAF1F8",
+          30
+        ],
+        [
+          "#F7F8F8",
+          62
+        ]
+      ],
+      "shape": "banner",
+      "w": 1200,
+      "h": 630,
+      "radius": 24,
+      "avatarBg": "#F7F8F8"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"630\" viewBox=\"0 0 1200 630\"><defs><linearGradient id=\"sp-pricing-haze\" gradientUnits=\"userSpaceOnUse\" x1=\"600\" y1=\"0\" x2=\"600\" y2=\"630\"><stop offset=\"0\" stop-color=\"#DCE9F5\"/><stop offset=\"0.3\" stop-color=\"#EAF1F8\"/><stop offset=\"0.62\" stop-color=\"#F7F8F8\"/></linearGradient></defs><rect width=\"1200\" height=\"630\" rx=\"24\" fill=\"url(#sp-pricing-haze)\"/></svg>",
+    "css": ":root {\n  --sp-pricing-haze: linear-gradient(180deg, #DCE9F5 0%, #EAF1F8 30%, #F7F8F8 62%);\n}\n\n.pricing-haze {\n  background: var(--sp-pricing-haze);\n  border-radius: 24px;\n}",
+    "gradient": "linear-gradient(180deg, #DCE9F5 0%, #EAF1F8 30%, #F7F8F8 62%)"
+  },
+  {
+    "preset": "pricing-haze",
+    "variant": "dot-180",
+    "state": {
+      "id": "pricing-haze",
+      "name": "Pricing haze",
+      "note": "Soft section band",
+      "usage": "light",
+      "type": "linear",
+      "angle": 180,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#DCE9F5",
+          0
+        ],
+        [
+          "#EAF1F8",
+          30
+        ],
+        [
+          "#F7F8F8",
+          62
+        ]
+      ],
+      "shape": "dot",
+      "w": 180,
+      "h": 180,
+      "radius": 0,
+      "avatarBg": "#F7F8F8"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"180\" height=\"180\" viewBox=\"0 0 180 180\"><defs><linearGradient id=\"sp-pricing-haze\" gradientUnits=\"userSpaceOnUse\" x1=\"90\" y1=\"0\" x2=\"90\" y2=\"180\"><stop offset=\"0\" stop-color=\"#DCE9F5\"/><stop offset=\"0.3\" stop-color=\"#EAF1F8\"/><stop offset=\"0.62\" stop-color=\"#F7F8F8\"/></linearGradient></defs><circle cx=\"90\" cy=\"90\" r=\"90\" fill=\"url(#sp-pricing-haze)\"/></svg>",
+    "css": ":root {\n  --sp-pricing-haze: linear-gradient(180deg, #DCE9F5 0%, #EAF1F8 30%, #F7F8F8 62%);\n}\n\n.pricing-haze {\n  width: 180px;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: var(--sp-pricing-haze);\n}",
+    "gradient": "linear-gradient(180deg, #DCE9F5 0%, #EAF1F8 30%, #F7F8F8 62%)"
+  },
+  {
+    "preset": "pricing-haze",
+    "variant": "angle-37",
+    "state": {
+      "id": "pricing-haze",
+      "name": "Pricing haze",
+      "note": "Soft section band",
+      "usage": "light",
+      "type": "linear",
+      "angle": 37,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#DCE9F5",
+          0
+        ],
+        [
+          "#EAF1F8",
+          30
+        ],
+        [
+          "#F7F8F8",
+          62
+        ]
+      ],
+      "shape": "banner",
+      "w": 1920,
+      "h": 1080,
+      "radius": 0,
+      "avatarBg": "#F7F8F8"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1920\" height=\"1080\" viewBox=\"0 0 1920 1080\"><defs><linearGradient id=\"sp-pricing-haze\" gradientUnits=\"userSpaceOnUse\" x1=\"352.77\" y1=\"1345.83\" x2=\"1567.23\" y2=\"-265.83\"><stop offset=\"0\" stop-color=\"#DCE9F5\"/><stop offset=\"0.3\" stop-color=\"#EAF1F8\"/><stop offset=\"0.62\" stop-color=\"#F7F8F8\"/></linearGradient></defs><rect width=\"1920\" height=\"1080\" fill=\"url(#sp-pricing-haze)\"/></svg>",
+    "css": ":root {\n  --sp-pricing-haze: linear-gradient(37deg, #DCE9F5 0%, #EAF1F8 30%, #F7F8F8 62%);\n}\n\n.pricing-haze {\n  background: var(--sp-pricing-haze);\n}",
+    "gradient": "linear-gradient(37deg, #DCE9F5 0%, #EAF1F8 30%, #F7F8F8 62%)"
+  },
+  {
+    "preset": "closing-dawn",
+    "variant": "default",
+    "state": {
+      "id": "closing-dawn",
+      "name": "Closing dawn",
+      "note": "Rises from the bottom",
+      "usage": "light",
+      "type": "linear",
+      "angle": 0,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#B9D3EC",
+          0
+        ],
+        [
+          "#DCE9F5",
+          40
+        ],
+        [
+          "#F7F8F8",
+          80
+        ]
+      ],
+      "shape": "banner",
+      "w": 1920,
+      "h": 1080,
+      "radius": 0,
+      "avatarBg": "#F7F8F8"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1920\" height=\"1080\" viewBox=\"0 0 1920 1080\"><defs><linearGradient id=\"sp-closing-dawn\" gradientUnits=\"userSpaceOnUse\" x1=\"960\" y1=\"1080\" x2=\"960\" y2=\"0\"><stop offset=\"0\" stop-color=\"#B9D3EC\"/><stop offset=\"0.4\" stop-color=\"#DCE9F5\"/><stop offset=\"0.8\" stop-color=\"#F7F8F8\"/></linearGradient></defs><rect width=\"1920\" height=\"1080\" fill=\"url(#sp-closing-dawn)\"/></svg>",
+    "css": ":root {\n  --sp-closing-dawn: linear-gradient(0deg, #B9D3EC 0%, #DCE9F5 40%, #F7F8F8 80%);\n}\n\n.closing-dawn {\n  background: var(--sp-closing-dawn);\n}",
+    "gradient": "linear-gradient(0deg, #B9D3EC 0%, #DCE9F5 40%, #F7F8F8 80%)"
+  },
+  {
+    "preset": "closing-dawn",
+    "variant": "avatar-400",
+    "state": {
+      "id": "closing-dawn",
+      "name": "Closing dawn",
+      "note": "Rises from the bottom",
+      "usage": "light",
+      "type": "linear",
+      "angle": 0,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#B9D3EC",
+          0
+        ],
+        [
+          "#DCE9F5",
+          40
+        ],
+        [
+          "#F7F8F8",
+          80
+        ]
+      ],
+      "shape": "avatar",
+      "w": 400,
+      "h": 400,
+      "radius": 0,
+      "avatarBg": "#F7F8F8"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 400 400\"><defs><linearGradient id=\"sp-closing-dawn\" gradientUnits=\"userSpaceOnUse\" x1=\"200\" y1=\"286\" x2=\"200\" y2=\"114\"><stop offset=\"0\" stop-color=\"#B9D3EC\"/><stop offset=\"0.4\" stop-color=\"#DCE9F5\"/><stop offset=\"0.8\" stop-color=\"#F7F8F8\"/></linearGradient></defs><circle cx=\"200\" cy=\"200\" r=\"200\" fill=\"#F7F8F8\"/><circle cx=\"200\" cy=\"200\" r=\"86\" fill=\"url(#sp-closing-dawn)\"/></svg>",
+    "css": ":root {\n  --sp-closing-dawn: linear-gradient(0deg, #B9D3EC 0%, #DCE9F5 40%, #F7F8F8 80%);\n}\n\n.closing-dawn-avatar {\n  width: 400px;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: #F7F8F8;\n  display: grid;\n  place-items: center;\n}\n.closing-dawn-avatar::after {\n  content: \"\";\n  width: 43%;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: var(--sp-closing-dawn);\n}",
+    "gradient": "linear-gradient(0deg, #B9D3EC 0%, #DCE9F5 40%, #F7F8F8 80%)"
+  },
+  {
+    "preset": "closing-dawn",
+    "variant": "banner-1200x630-r24",
+    "state": {
+      "id": "closing-dawn",
+      "name": "Closing dawn",
+      "note": "Rises from the bottom",
+      "usage": "light",
+      "type": "linear",
+      "angle": 0,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#B9D3EC",
+          0
+        ],
+        [
+          "#DCE9F5",
+          40
+        ],
+        [
+          "#F7F8F8",
+          80
+        ]
+      ],
+      "shape": "banner",
+      "w": 1200,
+      "h": 630,
+      "radius": 24,
+      "avatarBg": "#F7F8F8"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"630\" viewBox=\"0 0 1200 630\"><defs><linearGradient id=\"sp-closing-dawn\" gradientUnits=\"userSpaceOnUse\" x1=\"600\" y1=\"630\" x2=\"600\" y2=\"0\"><stop offset=\"0\" stop-color=\"#B9D3EC\"/><stop offset=\"0.4\" stop-color=\"#DCE9F5\"/><stop offset=\"0.8\" stop-color=\"#F7F8F8\"/></linearGradient></defs><rect width=\"1200\" height=\"630\" rx=\"24\" fill=\"url(#sp-closing-dawn)\"/></svg>",
+    "css": ":root {\n  --sp-closing-dawn: linear-gradient(0deg, #B9D3EC 0%, #DCE9F5 40%, #F7F8F8 80%);\n}\n\n.closing-dawn {\n  background: var(--sp-closing-dawn);\n  border-radius: 24px;\n}",
+    "gradient": "linear-gradient(0deg, #B9D3EC 0%, #DCE9F5 40%, #F7F8F8 80%)"
+  },
+  {
+    "preset": "closing-dawn",
+    "variant": "dot-180",
+    "state": {
+      "id": "closing-dawn",
+      "name": "Closing dawn",
+      "note": "Rises from the bottom",
+      "usage": "light",
+      "type": "linear",
+      "angle": 0,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#B9D3EC",
+          0
+        ],
+        [
+          "#DCE9F5",
+          40
+        ],
+        [
+          "#F7F8F8",
+          80
+        ]
+      ],
+      "shape": "dot",
+      "w": 180,
+      "h": 180,
+      "radius": 0,
+      "avatarBg": "#F7F8F8"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"180\" height=\"180\" viewBox=\"0 0 180 180\"><defs><linearGradient id=\"sp-closing-dawn\" gradientUnits=\"userSpaceOnUse\" x1=\"90\" y1=\"180\" x2=\"90\" y2=\"0\"><stop offset=\"0\" stop-color=\"#B9D3EC\"/><stop offset=\"0.4\" stop-color=\"#DCE9F5\"/><stop offset=\"0.8\" stop-color=\"#F7F8F8\"/></linearGradient></defs><circle cx=\"90\" cy=\"90\" r=\"90\" fill=\"url(#sp-closing-dawn)\"/></svg>",
+    "css": ":root {\n  --sp-closing-dawn: linear-gradient(0deg, #B9D3EC 0%, #DCE9F5 40%, #F7F8F8 80%);\n}\n\n.closing-dawn {\n  width: 180px;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: var(--sp-closing-dawn);\n}",
+    "gradient": "linear-gradient(0deg, #B9D3EC 0%, #DCE9F5 40%, #F7F8F8 80%)"
+  },
+  {
+    "preset": "closing-dawn",
+    "variant": "angle-37",
+    "state": {
+      "id": "closing-dawn",
+      "name": "Closing dawn",
+      "note": "Rises from the bottom",
+      "usage": "light",
+      "type": "linear",
+      "angle": 37,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#B9D3EC",
+          0
+        ],
+        [
+          "#DCE9F5",
+          40
+        ],
+        [
+          "#F7F8F8",
+          80
+        ]
+      ],
+      "shape": "banner",
+      "w": 1920,
+      "h": 1080,
+      "radius": 0,
+      "avatarBg": "#F7F8F8"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1920\" height=\"1080\" viewBox=\"0 0 1920 1080\"><defs><linearGradient id=\"sp-closing-dawn\" gradientUnits=\"userSpaceOnUse\" x1=\"352.77\" y1=\"1345.83\" x2=\"1567.23\" y2=\"-265.83\"><stop offset=\"0\" stop-color=\"#B9D3EC\"/><stop offset=\"0.4\" stop-color=\"#DCE9F5\"/><stop offset=\"0.8\" stop-color=\"#F7F8F8\"/></linearGradient></defs><rect width=\"1920\" height=\"1080\" fill=\"url(#sp-closing-dawn)\"/></svg>",
+    "css": ":root {\n  --sp-closing-dawn: linear-gradient(37deg, #B9D3EC 0%, #DCE9F5 40%, #F7F8F8 80%);\n}\n\n.closing-dawn {\n  background: var(--sp-closing-dawn);\n}",
+    "gradient": "linear-gradient(37deg, #B9D3EC 0%, #DCE9F5 40%, #F7F8F8 80%)"
+  },
+  {
+    "preset": "dot-light",
+    "variant": "default",
+    "state": {
+      "id": "dot-light",
+      "name": "Dot · light",
+      "note": "Mark on light backgrounds",
+      "usage": "light",
+      "type": "linear",
+      "angle": 160,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#8FAFCF",
+          0
+        ],
+        [
+          "#C9DAEA",
+          55
+        ],
+        [
+          "#E6DED4",
+          100
+        ]
+      ],
+      "shape": "dot",
+      "w": 512,
+      "h": 512,
+      "radius": 0,
+      "avatarBg": "#F7F8F8"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"512\" height=\"512\" viewBox=\"0 0 512 512\"><defs><linearGradient id=\"sp-dot-light\" gradientUnits=\"userSpaceOnUse\" x1=\"143.78\" y1=\"-52.33\" x2=\"368.22\" y2=\"564.33\"><stop offset=\"0\" stop-color=\"#8FAFCF\"/><stop offset=\"0.55\" stop-color=\"#C9DAEA\"/><stop offset=\"1\" stop-color=\"#E6DED4\"/></linearGradient></defs><circle cx=\"256\" cy=\"256\" r=\"256\" fill=\"url(#sp-dot-light)\"/></svg>",
+    "css": ":root {\n  --sp-dot-light: linear-gradient(160deg, #8FAFCF 0%, #C9DAEA 55%, #E6DED4 100%);\n}\n\n.dot-light {\n  width: 512px;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: var(--sp-dot-light);\n}",
+    "gradient": "linear-gradient(160deg, #8FAFCF 0%, #C9DAEA 55%, #E6DED4 100%)"
+  },
+  {
+    "preset": "dot-light",
+    "variant": "avatar-400",
+    "state": {
+      "id": "dot-light",
+      "name": "Dot · light",
+      "note": "Mark on light backgrounds",
+      "usage": "light",
+      "type": "linear",
+      "angle": 160,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#8FAFCF",
+          0
+        ],
+        [
+          "#C9DAEA",
+          55
+        ],
+        [
+          "#E6DED4",
+          100
+        ]
+      ],
+      "shape": "avatar",
+      "w": 400,
+      "h": 400,
+      "radius": 0,
+      "avatarBg": "#F7F8F8"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 400 400\"><defs><linearGradient id=\"sp-dot-light\" gradientUnits=\"userSpaceOnUse\" x1=\"162.3\" y1=\"96.42\" x2=\"237.7\" y2=\"303.58\"><stop offset=\"0\" stop-color=\"#8FAFCF\"/><stop offset=\"0.55\" stop-color=\"#C9DAEA\"/><stop offset=\"1\" stop-color=\"#E6DED4\"/></linearGradient></defs><circle cx=\"200\" cy=\"200\" r=\"200\" fill=\"#F7F8F8\"/><circle cx=\"200\" cy=\"200\" r=\"86\" fill=\"url(#sp-dot-light)\"/></svg>",
+    "css": ":root {\n  --sp-dot-light: linear-gradient(160deg, #8FAFCF 0%, #C9DAEA 55%, #E6DED4 100%);\n}\n\n.dot-light-avatar {\n  width: 400px;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: #F7F8F8;\n  display: grid;\n  place-items: center;\n}\n.dot-light-avatar::after {\n  content: \"\";\n  width: 43%;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: var(--sp-dot-light);\n}",
+    "gradient": "linear-gradient(160deg, #8FAFCF 0%, #C9DAEA 55%, #E6DED4 100%)"
+  },
+  {
+    "preset": "dot-light",
+    "variant": "banner-1200x630-r24",
+    "state": {
+      "id": "dot-light",
+      "name": "Dot · light",
+      "note": "Mark on light backgrounds",
+      "usage": "light",
+      "type": "linear",
+      "angle": 160,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#8FAFCF",
+          0
+        ],
+        [
+          "#C9DAEA",
+          55
+        ],
+        [
+          "#E6DED4",
+          100
+        ]
+      ],
+      "shape": "banner",
+      "w": 1200,
+      "h": 630,
+      "radius": 24,
+      "avatarBg": "#F7F8F8"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"630\" viewBox=\"0 0 1200 630\"><defs><linearGradient id=\"sp-dot-light\" gradientUnits=\"userSpaceOnUse\" x1=\"428.57\" y1=\"-155.99\" x2=\"771.43\" y2=\"785.99\"><stop offset=\"0\" stop-color=\"#8FAFCF\"/><stop offset=\"0.55\" stop-color=\"#C9DAEA\"/><stop offset=\"1\" stop-color=\"#E6DED4\"/></linearGradient></defs><rect width=\"1200\" height=\"630\" rx=\"24\" fill=\"url(#sp-dot-light)\"/></svg>",
+    "css": ":root {\n  --sp-dot-light: linear-gradient(160deg, #8FAFCF 0%, #C9DAEA 55%, #E6DED4 100%);\n}\n\n.dot-light {\n  background: var(--sp-dot-light);\n  border-radius: 24px;\n}",
+    "gradient": "linear-gradient(160deg, #8FAFCF 0%, #C9DAEA 55%, #E6DED4 100%)"
+  },
+  {
+    "preset": "dot-light",
+    "variant": "dot-180",
+    "state": {
+      "id": "dot-light",
+      "name": "Dot · light",
+      "note": "Mark on light backgrounds",
+      "usage": "light",
+      "type": "linear",
+      "angle": 160,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#8FAFCF",
+          0
+        ],
+        [
+          "#C9DAEA",
+          55
+        ],
+        [
+          "#E6DED4",
+          100
+        ]
+      ],
+      "shape": "dot",
+      "w": 180,
+      "h": 180,
+      "radius": 0,
+      "avatarBg": "#F7F8F8"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"180\" height=\"180\" viewBox=\"0 0 180 180\"><defs><linearGradient id=\"sp-dot-light\" gradientUnits=\"userSpaceOnUse\" x1=\"50.55\" y1=\"-18.4\" x2=\"129.45\" y2=\"198.4\"><stop offset=\"0\" stop-color=\"#8FAFCF\"/><stop offset=\"0.55\" stop-color=\"#C9DAEA\"/><stop offset=\"1\" stop-color=\"#E6DED4\"/></linearGradient></defs><circle cx=\"90\" cy=\"90\" r=\"90\" fill=\"url(#sp-dot-light)\"/></svg>",
+    "css": ":root {\n  --sp-dot-light: linear-gradient(160deg, #8FAFCF 0%, #C9DAEA 55%, #E6DED4 100%);\n}\n\n.dot-light {\n  width: 180px;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: var(--sp-dot-light);\n}",
+    "gradient": "linear-gradient(160deg, #8FAFCF 0%, #C9DAEA 55%, #E6DED4 100%)"
+  },
+  {
+    "preset": "dot-light",
+    "variant": "angle-37",
+    "state": {
+      "id": "dot-light",
+      "name": "Dot · light",
+      "note": "Mark on light backgrounds",
+      "usage": "light",
+      "type": "linear",
+      "angle": 37,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#8FAFCF",
+          0
+        ],
+        [
+          "#C9DAEA",
+          55
+        ],
+        [
+          "#E6DED4",
+          100
+        ]
+      ],
+      "shape": "dot",
+      "w": 512,
+      "h": 512,
+      "radius": 0,
+      "avatarBg": "#F7F8F8"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"512\" height=\"512\" viewBox=\"0 0 512 512\"><defs><linearGradient id=\"sp-dot-light\" gradientUnits=\"userSpaceOnUse\" x1=\"40.24\" y1=\"542.32\" x2=\"471.76\" y2=\"-30.32\"><stop offset=\"0\" stop-color=\"#8FAFCF\"/><stop offset=\"0.55\" stop-color=\"#C9DAEA\"/><stop offset=\"1\" stop-color=\"#E6DED4\"/></linearGradient></defs><circle cx=\"256\" cy=\"256\" r=\"256\" fill=\"url(#sp-dot-light)\"/></svg>",
+    "css": ":root {\n  --sp-dot-light: linear-gradient(37deg, #8FAFCF 0%, #C9DAEA 55%, #E6DED4 100%);\n}\n\n.dot-light {\n  width: 512px;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: var(--sp-dot-light);\n}",
+    "gradient": "linear-gradient(37deg, #8FAFCF 0%, #C9DAEA 55%, #E6DED4 100%)"
+  },
+  {
+    "preset": "morning-sun",
+    "variant": "default",
+    "state": {
+      "id": "morning-sun",
+      "name": "Morning sun",
+      "note": "Lit sphere, radial",
+      "usage": "light",
+      "type": "radial",
+      "angle": 180,
+      "cx": 35,
+      "cy": 30,
+      "stops": [
+        [
+          "#EEF4FA",
+          0
+        ],
+        [
+          "#B9D3EC",
+          55
+        ],
+        [
+          "#87A8CA",
+          100
+        ]
+      ],
+      "shape": "dot",
+      "w": 512,
+      "h": 512,
+      "radius": 0,
+      "avatarBg": "#F7F8F8"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"512\" height=\"512\" viewBox=\"0 0 512 512\"><defs><radialGradient id=\"sp-morning-sun\" gradientUnits=\"userSpaceOnUse\" cx=\"179.2\" cy=\"153.6\" r=\"489.09\"><stop offset=\"0\" stop-color=\"#EEF4FA\"/><stop offset=\"0.55\" stop-color=\"#B9D3EC\"/><stop offset=\"1\" stop-color=\"#87A8CA\"/></radialGradient></defs><circle cx=\"256\" cy=\"256\" r=\"256\" fill=\"url(#sp-morning-sun)\"/></svg>",
+    "css": ":root {\n  --sp-morning-sun: radial-gradient(circle at 35% 30%, #EEF4FA 0%, #B9D3EC 55%, #87A8CA 100%);\n}\n\n.morning-sun {\n  width: 512px;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: var(--sp-morning-sun);\n}",
+    "gradient": "radial-gradient(circle at 35% 30%, #EEF4FA 0%, #B9D3EC 55%, #87A8CA 100%)"
+  },
+  {
+    "preset": "morning-sun",
+    "variant": "avatar-400",
+    "state": {
+      "id": "morning-sun",
+      "name": "Morning sun",
+      "note": "Lit sphere, radial",
+      "usage": "light",
+      "type": "radial",
+      "angle": 180,
+      "cx": 35,
+      "cy": 30,
+      "stops": [
+        [
+          "#EEF4FA",
+          0
+        ],
+        [
+          "#B9D3EC",
+          55
+        ],
+        [
+          "#87A8CA",
+          100
+        ]
+      ],
+      "shape": "avatar",
+      "w": 400,
+      "h": 400,
+      "radius": 0,
+      "avatarBg": "#F7F8F8"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 400 400\"><defs><radialGradient id=\"sp-morning-sun\" gradientUnits=\"userSpaceOnUse\" cx=\"174.2\" cy=\"165.6\" r=\"164.3\"><stop offset=\"0\" stop-color=\"#EEF4FA\"/><stop offset=\"0.55\" stop-color=\"#B9D3EC\"/><stop offset=\"1\" stop-color=\"#87A8CA\"/></radialGradient></defs><circle cx=\"200\" cy=\"200\" r=\"200\" fill=\"#F7F8F8\"/><circle cx=\"200\" cy=\"200\" r=\"86\" fill=\"url(#sp-morning-sun)\"/></svg>",
+    "css": ":root {\n  --sp-morning-sun: radial-gradient(circle at 35% 30%, #EEF4FA 0%, #B9D3EC 55%, #87A8CA 100%);\n}\n\n.morning-sun-avatar {\n  width: 400px;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: #F7F8F8;\n  display: grid;\n  place-items: center;\n}\n.morning-sun-avatar::after {\n  content: \"\";\n  width: 43%;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: var(--sp-morning-sun);\n}",
+    "gradient": "radial-gradient(circle at 35% 30%, #EEF4FA 0%, #B9D3EC 55%, #87A8CA 100%)"
+  },
+  {
+    "preset": "morning-sun",
+    "variant": "banner-1200x630-r24",
+    "state": {
+      "id": "morning-sun",
+      "name": "Morning sun",
+      "note": "Lit sphere, radial",
+      "usage": "light",
+      "type": "radial",
+      "angle": 180,
+      "cx": 35,
+      "cy": 30,
+      "stops": [
+        [
+          "#EEF4FA",
+          0
+        ],
+        [
+          "#B9D3EC",
+          55
+        ],
+        [
+          "#87A8CA",
+          100
+        ]
+      ],
+      "shape": "banner",
+      "w": 1200,
+      "h": 630,
+      "radius": 24,
+      "avatarBg": "#F7F8F8"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"630\" viewBox=\"0 0 1200 630\"><defs><radialGradient id=\"sp-morning-sun\" gradientUnits=\"userSpaceOnUse\" cx=\"420\" cy=\"189\" r=\"896.04\"><stop offset=\"0\" stop-color=\"#EEF4FA\"/><stop offset=\"0.55\" stop-color=\"#B9D3EC\"/><stop offset=\"1\" stop-color=\"#87A8CA\"/></radialGradient></defs><rect width=\"1200\" height=\"630\" rx=\"24\" fill=\"url(#sp-morning-sun)\"/></svg>",
+    "css": ":root {\n  --sp-morning-sun: radial-gradient(circle at 35% 30%, #EEF4FA 0%, #B9D3EC 55%, #87A8CA 100%);\n}\n\n.morning-sun {\n  background: var(--sp-morning-sun);\n  border-radius: 24px;\n}",
+    "gradient": "radial-gradient(circle at 35% 30%, #EEF4FA 0%, #B9D3EC 55%, #87A8CA 100%)"
+  },
+  {
+    "preset": "morning-sun",
+    "variant": "dot-180",
+    "state": {
+      "id": "morning-sun",
+      "name": "Morning sun",
+      "note": "Lit sphere, radial",
+      "usage": "light",
+      "type": "radial",
+      "angle": 180,
+      "cx": 35,
+      "cy": 30,
+      "stops": [
+        [
+          "#EEF4FA",
+          0
+        ],
+        [
+          "#B9D3EC",
+          55
+        ],
+        [
+          "#87A8CA",
+          100
+        ]
+      ],
+      "shape": "dot",
+      "w": 180,
+      "h": 180,
+      "radius": 0,
+      "avatarBg": "#F7F8F8"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"180\" height=\"180\" viewBox=\"0 0 180 180\"><defs><radialGradient id=\"sp-morning-sun\" gradientUnits=\"userSpaceOnUse\" cx=\"63\" cy=\"54\" r=\"171.94\"><stop offset=\"0\" stop-color=\"#EEF4FA\"/><stop offset=\"0.55\" stop-color=\"#B9D3EC\"/><stop offset=\"1\" stop-color=\"#87A8CA\"/></radialGradient></defs><circle cx=\"90\" cy=\"90\" r=\"90\" fill=\"url(#sp-morning-sun)\"/></svg>",
+    "css": ":root {\n  --sp-morning-sun: radial-gradient(circle at 35% 30%, #EEF4FA 0%, #B9D3EC 55%, #87A8CA 100%);\n}\n\n.morning-sun {\n  width: 180px;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: var(--sp-morning-sun);\n}",
+    "gradient": "radial-gradient(circle at 35% 30%, #EEF4FA 0%, #B9D3EC 55%, #87A8CA 100%)"
+  },
+  {
+    "preset": "morning-sun",
+    "variant": "angle-37",
+    "state": {
+      "id": "morning-sun",
+      "name": "Morning sun",
+      "note": "Lit sphere, radial",
+      "usage": "light",
+      "type": "linear",
+      "angle": 37,
+      "cx": 35,
+      "cy": 30,
+      "stops": [
+        [
+          "#EEF4FA",
+          0
+        ],
+        [
+          "#B9D3EC",
+          55
+        ],
+        [
+          "#87A8CA",
+          100
+        ]
+      ],
+      "shape": "dot",
+      "w": 512,
+      "h": 512,
+      "radius": 0,
+      "avatarBg": "#F7F8F8"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"512\" height=\"512\" viewBox=\"0 0 512 512\"><defs><linearGradient id=\"sp-morning-sun\" gradientUnits=\"userSpaceOnUse\" x1=\"40.24\" y1=\"542.32\" x2=\"471.76\" y2=\"-30.32\"><stop offset=\"0\" stop-color=\"#EEF4FA\"/><stop offset=\"0.55\" stop-color=\"#B9D3EC\"/><stop offset=\"1\" stop-color=\"#87A8CA\"/></linearGradient></defs><circle cx=\"256\" cy=\"256\" r=\"256\" fill=\"url(#sp-morning-sun)\"/></svg>",
+    "css": ":root {\n  --sp-morning-sun: linear-gradient(37deg, #EEF4FA 0%, #B9D3EC 55%, #87A8CA 100%);\n}\n\n.morning-sun {\n  width: 512px;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: var(--sp-morning-sun);\n}",
+    "gradient": "linear-gradient(37deg, #EEF4FA 0%, #B9D3EC 55%, #87A8CA 100%)"
+  },
+  {
+    "preset": "dusk-panel",
+    "variant": "default",
+    "state": {
+      "id": "dusk-panel",
+      "name": "Dusk panel",
+      "note": "Dark section band",
+      "usage": "dark",
+      "type": "linear",
+      "angle": 180,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#1C2633",
+          0
+        ],
+        [
+          "#17191C",
+          60
+        ]
+      ],
+      "shape": "banner",
+      "w": 1920,
+      "h": 1080,
+      "radius": 0,
+      "avatarBg": "#17191C"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1920\" height=\"1080\" viewBox=\"0 0 1920 1080\"><defs><linearGradient id=\"sp-dusk-panel\" gradientUnits=\"userSpaceOnUse\" x1=\"960\" y1=\"0\" x2=\"960\" y2=\"1080\"><stop offset=\"0\" stop-color=\"#1C2633\"/><stop offset=\"0.6\" stop-color=\"#17191C\"/></linearGradient></defs><rect width=\"1920\" height=\"1080\" fill=\"url(#sp-dusk-panel)\"/></svg>",
+    "css": ":root {\n  --sp-dusk-panel: linear-gradient(180deg, #1C2633 0%, #17191C 60%);\n}\n\n.dusk-panel {\n  background: var(--sp-dusk-panel);\n}",
+    "gradient": "linear-gradient(180deg, #1C2633 0%, #17191C 60%)"
+  },
+  {
+    "preset": "dusk-panel",
+    "variant": "avatar-400",
+    "state": {
+      "id": "dusk-panel",
+      "name": "Dusk panel",
+      "note": "Dark section band",
+      "usage": "dark",
+      "type": "linear",
+      "angle": 180,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#1C2633",
+          0
+        ],
+        [
+          "#17191C",
+          60
+        ]
+      ],
+      "shape": "avatar",
+      "w": 400,
+      "h": 400,
+      "radius": 0,
+      "avatarBg": "#17191C"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 400 400\"><defs><linearGradient id=\"sp-dusk-panel\" gradientUnits=\"userSpaceOnUse\" x1=\"200\" y1=\"114\" x2=\"200\" y2=\"286\"><stop offset=\"0\" stop-color=\"#1C2633\"/><stop offset=\"0.6\" stop-color=\"#17191C\"/></linearGradient></defs><circle cx=\"200\" cy=\"200\" r=\"200\" fill=\"#17191C\"/><circle cx=\"200\" cy=\"200\" r=\"86\" fill=\"url(#sp-dusk-panel)\"/></svg>",
+    "css": ":root {\n  --sp-dusk-panel: linear-gradient(180deg, #1C2633 0%, #17191C 60%);\n}\n\n.dusk-panel-avatar {\n  width: 400px;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: #17191C;\n  display: grid;\n  place-items: center;\n}\n.dusk-panel-avatar::after {\n  content: \"\";\n  width: 43%;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: var(--sp-dusk-panel);\n}",
+    "gradient": "linear-gradient(180deg, #1C2633 0%, #17191C 60%)"
+  },
+  {
+    "preset": "dusk-panel",
+    "variant": "banner-1200x630-r24",
+    "state": {
+      "id": "dusk-panel",
+      "name": "Dusk panel",
+      "note": "Dark section band",
+      "usage": "dark",
+      "type": "linear",
+      "angle": 180,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#1C2633",
+          0
+        ],
+        [
+          "#17191C",
+          60
+        ]
+      ],
+      "shape": "banner",
+      "w": 1200,
+      "h": 630,
+      "radius": 24,
+      "avatarBg": "#17191C"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"630\" viewBox=\"0 0 1200 630\"><defs><linearGradient id=\"sp-dusk-panel\" gradientUnits=\"userSpaceOnUse\" x1=\"600\" y1=\"0\" x2=\"600\" y2=\"630\"><stop offset=\"0\" stop-color=\"#1C2633\"/><stop offset=\"0.6\" stop-color=\"#17191C\"/></linearGradient></defs><rect width=\"1200\" height=\"630\" rx=\"24\" fill=\"url(#sp-dusk-panel)\"/></svg>",
+    "css": ":root {\n  --sp-dusk-panel: linear-gradient(180deg, #1C2633 0%, #17191C 60%);\n}\n\n.dusk-panel {\n  background: var(--sp-dusk-panel);\n  border-radius: 24px;\n}",
+    "gradient": "linear-gradient(180deg, #1C2633 0%, #17191C 60%)"
+  },
+  {
+    "preset": "dusk-panel",
+    "variant": "dot-180",
+    "state": {
+      "id": "dusk-panel",
+      "name": "Dusk panel",
+      "note": "Dark section band",
+      "usage": "dark",
+      "type": "linear",
+      "angle": 180,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#1C2633",
+          0
+        ],
+        [
+          "#17191C",
+          60
+        ]
+      ],
+      "shape": "dot",
+      "w": 180,
+      "h": 180,
+      "radius": 0,
+      "avatarBg": "#17191C"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"180\" height=\"180\" viewBox=\"0 0 180 180\"><defs><linearGradient id=\"sp-dusk-panel\" gradientUnits=\"userSpaceOnUse\" x1=\"90\" y1=\"0\" x2=\"90\" y2=\"180\"><stop offset=\"0\" stop-color=\"#1C2633\"/><stop offset=\"0.6\" stop-color=\"#17191C\"/></linearGradient></defs><circle cx=\"90\" cy=\"90\" r=\"90\" fill=\"url(#sp-dusk-panel)\"/></svg>",
+    "css": ":root {\n  --sp-dusk-panel: linear-gradient(180deg, #1C2633 0%, #17191C 60%);\n}\n\n.dusk-panel {\n  width: 180px;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: var(--sp-dusk-panel);\n}",
+    "gradient": "linear-gradient(180deg, #1C2633 0%, #17191C 60%)"
+  },
+  {
+    "preset": "dusk-panel",
+    "variant": "angle-37",
+    "state": {
+      "id": "dusk-panel",
+      "name": "Dusk panel",
+      "note": "Dark section band",
+      "usage": "dark",
+      "type": "linear",
+      "angle": 37,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#1C2633",
+          0
+        ],
+        [
+          "#17191C",
+          60
+        ]
+      ],
+      "shape": "banner",
+      "w": 1920,
+      "h": 1080,
+      "radius": 0,
+      "avatarBg": "#17191C"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1920\" height=\"1080\" viewBox=\"0 0 1920 1080\"><defs><linearGradient id=\"sp-dusk-panel\" gradientUnits=\"userSpaceOnUse\" x1=\"352.77\" y1=\"1345.83\" x2=\"1567.23\" y2=\"-265.83\"><stop offset=\"0\" stop-color=\"#1C2633\"/><stop offset=\"0.6\" stop-color=\"#17191C\"/></linearGradient></defs><rect width=\"1920\" height=\"1080\" fill=\"url(#sp-dusk-panel)\"/></svg>",
+    "css": ":root {\n  --sp-dusk-panel: linear-gradient(37deg, #1C2633 0%, #17191C 60%);\n}\n\n.dusk-panel {\n  background: var(--sp-dusk-panel);\n}",
+    "gradient": "linear-gradient(37deg, #1C2633 0%, #17191C 60%)"
+  },
+  {
+    "preset": "dot-dark",
+    "variant": "default",
+    "state": {
+      "id": "dot-dark",
+      "name": "Dot · dark",
+      "note": "Mark on dark backgrounds",
+      "usage": "dark",
+      "type": "linear",
+      "angle": 160,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#F7F8F8",
+          0
+        ],
+        [
+          "#DCE9F5",
+          45
+        ],
+        [
+          "#B9D3EC",
+          100
+        ]
+      ],
+      "shape": "dot",
+      "w": 512,
+      "h": 512,
+      "radius": 0,
+      "avatarBg": "#17191C"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"512\" height=\"512\" viewBox=\"0 0 512 512\"><defs><linearGradient id=\"sp-dot-dark\" gradientUnits=\"userSpaceOnUse\" x1=\"143.78\" y1=\"-52.33\" x2=\"368.22\" y2=\"564.33\"><stop offset=\"0\" stop-color=\"#F7F8F8\"/><stop offset=\"0.45\" stop-color=\"#DCE9F5\"/><stop offset=\"1\" stop-color=\"#B9D3EC\"/></linearGradient></defs><circle cx=\"256\" cy=\"256\" r=\"256\" fill=\"url(#sp-dot-dark)\"/></svg>",
+    "css": ":root {\n  --sp-dot-dark: linear-gradient(160deg, #F7F8F8 0%, #DCE9F5 45%, #B9D3EC 100%);\n}\n\n.dot-dark {\n  width: 512px;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: var(--sp-dot-dark);\n}",
+    "gradient": "linear-gradient(160deg, #F7F8F8 0%, #DCE9F5 45%, #B9D3EC 100%)"
+  },
+  {
+    "preset": "dot-dark",
+    "variant": "avatar-400",
+    "state": {
+      "id": "dot-dark",
+      "name": "Dot · dark",
+      "note": "Mark on dark backgrounds",
+      "usage": "dark",
+      "type": "linear",
+      "angle": 160,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#F7F8F8",
+          0
+        ],
+        [
+          "#DCE9F5",
+          45
+        ],
+        [
+          "#B9D3EC",
+          100
+        ]
+      ],
+      "shape": "avatar",
+      "w": 400,
+      "h": 400,
+      "radius": 0,
+      "avatarBg": "#17191C"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 400 400\"><defs><linearGradient id=\"sp-dot-dark\" gradientUnits=\"userSpaceOnUse\" x1=\"162.3\" y1=\"96.42\" x2=\"237.7\" y2=\"303.58\"><stop offset=\"0\" stop-color=\"#F7F8F8\"/><stop offset=\"0.45\" stop-color=\"#DCE9F5\"/><stop offset=\"1\" stop-color=\"#B9D3EC\"/></linearGradient></defs><circle cx=\"200\" cy=\"200\" r=\"200\" fill=\"#17191C\"/><circle cx=\"200\" cy=\"200\" r=\"86\" fill=\"url(#sp-dot-dark)\"/></svg>",
+    "css": ":root {\n  --sp-dot-dark: linear-gradient(160deg, #F7F8F8 0%, #DCE9F5 45%, #B9D3EC 100%);\n}\n\n.dot-dark-avatar {\n  width: 400px;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: #17191C;\n  display: grid;\n  place-items: center;\n}\n.dot-dark-avatar::after {\n  content: \"\";\n  width: 43%;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: var(--sp-dot-dark);\n}",
+    "gradient": "linear-gradient(160deg, #F7F8F8 0%, #DCE9F5 45%, #B9D3EC 100%)"
+  },
+  {
+    "preset": "dot-dark",
+    "variant": "banner-1200x630-r24",
+    "state": {
+      "id": "dot-dark",
+      "name": "Dot · dark",
+      "note": "Mark on dark backgrounds",
+      "usage": "dark",
+      "type": "linear",
+      "angle": 160,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#F7F8F8",
+          0
+        ],
+        [
+          "#DCE9F5",
+          45
+        ],
+        [
+          "#B9D3EC",
+          100
+        ]
+      ],
+      "shape": "banner",
+      "w": 1200,
+      "h": 630,
+      "radius": 24,
+      "avatarBg": "#17191C"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"630\" viewBox=\"0 0 1200 630\"><defs><linearGradient id=\"sp-dot-dark\" gradientUnits=\"userSpaceOnUse\" x1=\"428.57\" y1=\"-155.99\" x2=\"771.43\" y2=\"785.99\"><stop offset=\"0\" stop-color=\"#F7F8F8\"/><stop offset=\"0.45\" stop-color=\"#DCE9F5\"/><stop offset=\"1\" stop-color=\"#B9D3EC\"/></linearGradient></defs><rect width=\"1200\" height=\"630\" rx=\"24\" fill=\"url(#sp-dot-dark)\"/></svg>",
+    "css": ":root {\n  --sp-dot-dark: linear-gradient(160deg, #F7F8F8 0%, #DCE9F5 45%, #B9D3EC 100%);\n}\n\n.dot-dark {\n  background: var(--sp-dot-dark);\n  border-radius: 24px;\n}",
+    "gradient": "linear-gradient(160deg, #F7F8F8 0%, #DCE9F5 45%, #B9D3EC 100%)"
+  },
+  {
+    "preset": "dot-dark",
+    "variant": "dot-180",
+    "state": {
+      "id": "dot-dark",
+      "name": "Dot · dark",
+      "note": "Mark on dark backgrounds",
+      "usage": "dark",
+      "type": "linear",
+      "angle": 160,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#F7F8F8",
+          0
+        ],
+        [
+          "#DCE9F5",
+          45
+        ],
+        [
+          "#B9D3EC",
+          100
+        ]
+      ],
+      "shape": "dot",
+      "w": 180,
+      "h": 180,
+      "radius": 0,
+      "avatarBg": "#17191C"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"180\" height=\"180\" viewBox=\"0 0 180 180\"><defs><linearGradient id=\"sp-dot-dark\" gradientUnits=\"userSpaceOnUse\" x1=\"50.55\" y1=\"-18.4\" x2=\"129.45\" y2=\"198.4\"><stop offset=\"0\" stop-color=\"#F7F8F8\"/><stop offset=\"0.45\" stop-color=\"#DCE9F5\"/><stop offset=\"1\" stop-color=\"#B9D3EC\"/></linearGradient></defs><circle cx=\"90\" cy=\"90\" r=\"90\" fill=\"url(#sp-dot-dark)\"/></svg>",
+    "css": ":root {\n  --sp-dot-dark: linear-gradient(160deg, #F7F8F8 0%, #DCE9F5 45%, #B9D3EC 100%);\n}\n\n.dot-dark {\n  width: 180px;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: var(--sp-dot-dark);\n}",
+    "gradient": "linear-gradient(160deg, #F7F8F8 0%, #DCE9F5 45%, #B9D3EC 100%)"
+  },
+  {
+    "preset": "dot-dark",
+    "variant": "angle-37",
+    "state": {
+      "id": "dot-dark",
+      "name": "Dot · dark",
+      "note": "Mark on dark backgrounds",
+      "usage": "dark",
+      "type": "linear",
+      "angle": 37,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#F7F8F8",
+          0
+        ],
+        [
+          "#DCE9F5",
+          45
+        ],
+        [
+          "#B9D3EC",
+          100
+        ]
+      ],
+      "shape": "dot",
+      "w": 512,
+      "h": 512,
+      "radius": 0,
+      "avatarBg": "#17191C"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"512\" height=\"512\" viewBox=\"0 0 512 512\"><defs><linearGradient id=\"sp-dot-dark\" gradientUnits=\"userSpaceOnUse\" x1=\"40.24\" y1=\"542.32\" x2=\"471.76\" y2=\"-30.32\"><stop offset=\"0\" stop-color=\"#F7F8F8\"/><stop offset=\"0.45\" stop-color=\"#DCE9F5\"/><stop offset=\"1\" stop-color=\"#B9D3EC\"/></linearGradient></defs><circle cx=\"256\" cy=\"256\" r=\"256\" fill=\"url(#sp-dot-dark)\"/></svg>",
+    "css": ":root {\n  --sp-dot-dark: linear-gradient(37deg, #F7F8F8 0%, #DCE9F5 45%, #B9D3EC 100%);\n}\n\n.dot-dark {\n  width: 512px;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: var(--sp-dot-dark);\n}",
+    "gradient": "linear-gradient(37deg, #F7F8F8 0%, #DCE9F5 45%, #B9D3EC 100%)"
+  },
+  {
+    "preset": "footer-glow",
+    "variant": "default",
+    "state": {
+      "id": "footer-glow",
+      "name": "Footer glow",
+      "note": "Logo dot in the footer",
+      "usage": "dark",
+      "type": "linear",
+      "angle": 160,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#C1E1F8",
+          0
+        ],
+        [
+          "#FBFBFB",
+          100
+        ]
+      ],
+      "shape": "dot",
+      "w": 512,
+      "h": 512,
+      "radius": 0,
+      "avatarBg": "#17191C"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"512\" height=\"512\" viewBox=\"0 0 512 512\"><defs><linearGradient id=\"sp-footer-glow\" gradientUnits=\"userSpaceOnUse\" x1=\"143.78\" y1=\"-52.33\" x2=\"368.22\" y2=\"564.33\"><stop offset=\"0\" stop-color=\"#C1E1F8\"/><stop offset=\"1\" stop-color=\"#FBFBFB\"/></linearGradient></defs><circle cx=\"256\" cy=\"256\" r=\"256\" fill=\"url(#sp-footer-glow)\"/></svg>",
+    "css": ":root {\n  --sp-footer-glow: linear-gradient(160deg, #C1E1F8 0%, #FBFBFB 100%);\n}\n\n.footer-glow {\n  width: 512px;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: var(--sp-footer-glow);\n}",
+    "gradient": "linear-gradient(160deg, #C1E1F8 0%, #FBFBFB 100%)"
+  },
+  {
+    "preset": "footer-glow",
+    "variant": "avatar-400",
+    "state": {
+      "id": "footer-glow",
+      "name": "Footer glow",
+      "note": "Logo dot in the footer",
+      "usage": "dark",
+      "type": "linear",
+      "angle": 160,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#C1E1F8",
+          0
+        ],
+        [
+          "#FBFBFB",
+          100
+        ]
+      ],
+      "shape": "avatar",
+      "w": 400,
+      "h": 400,
+      "radius": 0,
+      "avatarBg": "#17191C"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 400 400\"><defs><linearGradient id=\"sp-footer-glow\" gradientUnits=\"userSpaceOnUse\" x1=\"162.3\" y1=\"96.42\" x2=\"237.7\" y2=\"303.58\"><stop offset=\"0\" stop-color=\"#C1E1F8\"/><stop offset=\"1\" stop-color=\"#FBFBFB\"/></linearGradient></defs><circle cx=\"200\" cy=\"200\" r=\"200\" fill=\"#17191C\"/><circle cx=\"200\" cy=\"200\" r=\"86\" fill=\"url(#sp-footer-glow)\"/></svg>",
+    "css": ":root {\n  --sp-footer-glow: linear-gradient(160deg, #C1E1F8 0%, #FBFBFB 100%);\n}\n\n.footer-glow-avatar {\n  width: 400px;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: #17191C;\n  display: grid;\n  place-items: center;\n}\n.footer-glow-avatar::after {\n  content: \"\";\n  width: 43%;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: var(--sp-footer-glow);\n}",
+    "gradient": "linear-gradient(160deg, #C1E1F8 0%, #FBFBFB 100%)"
+  },
+  {
+    "preset": "footer-glow",
+    "variant": "banner-1200x630-r24",
+    "state": {
+      "id": "footer-glow",
+      "name": "Footer glow",
+      "note": "Logo dot in the footer",
+      "usage": "dark",
+      "type": "linear",
+      "angle": 160,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#C1E1F8",
+          0
+        ],
+        [
+          "#FBFBFB",
+          100
+        ]
+      ],
+      "shape": "banner",
+      "w": 1200,
+      "h": 630,
+      "radius": 24,
+      "avatarBg": "#17191C"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"630\" viewBox=\"0 0 1200 630\"><defs><linearGradient id=\"sp-footer-glow\" gradientUnits=\"userSpaceOnUse\" x1=\"428.57\" y1=\"-155.99\" x2=\"771.43\" y2=\"785.99\"><stop offset=\"0\" stop-color=\"#C1E1F8\"/><stop offset=\"1\" stop-color=\"#FBFBFB\"/></linearGradient></defs><rect width=\"1200\" height=\"630\" rx=\"24\" fill=\"url(#sp-footer-glow)\"/></svg>",
+    "css": ":root {\n  --sp-footer-glow: linear-gradient(160deg, #C1E1F8 0%, #FBFBFB 100%);\n}\n\n.footer-glow {\n  background: var(--sp-footer-glow);\n  border-radius: 24px;\n}",
+    "gradient": "linear-gradient(160deg, #C1E1F8 0%, #FBFBFB 100%)"
+  },
+  {
+    "preset": "footer-glow",
+    "variant": "dot-180",
+    "state": {
+      "id": "footer-glow",
+      "name": "Footer glow",
+      "note": "Logo dot in the footer",
+      "usage": "dark",
+      "type": "linear",
+      "angle": 160,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#C1E1F8",
+          0
+        ],
+        [
+          "#FBFBFB",
+          100
+        ]
+      ],
+      "shape": "dot",
+      "w": 180,
+      "h": 180,
+      "radius": 0,
+      "avatarBg": "#17191C"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"180\" height=\"180\" viewBox=\"0 0 180 180\"><defs><linearGradient id=\"sp-footer-glow\" gradientUnits=\"userSpaceOnUse\" x1=\"50.55\" y1=\"-18.4\" x2=\"129.45\" y2=\"198.4\"><stop offset=\"0\" stop-color=\"#C1E1F8\"/><stop offset=\"1\" stop-color=\"#FBFBFB\"/></linearGradient></defs><circle cx=\"90\" cy=\"90\" r=\"90\" fill=\"url(#sp-footer-glow)\"/></svg>",
+    "css": ":root {\n  --sp-footer-glow: linear-gradient(160deg, #C1E1F8 0%, #FBFBFB 100%);\n}\n\n.footer-glow {\n  width: 180px;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: var(--sp-footer-glow);\n}",
+    "gradient": "linear-gradient(160deg, #C1E1F8 0%, #FBFBFB 100%)"
+  },
+  {
+    "preset": "footer-glow",
+    "variant": "angle-37",
+    "state": {
+      "id": "footer-glow",
+      "name": "Footer glow",
+      "note": "Logo dot in the footer",
+      "usage": "dark",
+      "type": "linear",
+      "angle": 37,
+      "cx": 50,
+      "cy": 50,
+      "stops": [
+        [
+          "#C1E1F8",
+          0
+        ],
+        [
+          "#FBFBFB",
+          100
+        ]
+      ],
+      "shape": "dot",
+      "w": 512,
+      "h": 512,
+      "radius": 0,
+      "avatarBg": "#17191C"
+    },
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"512\" height=\"512\" viewBox=\"0 0 512 512\"><defs><linearGradient id=\"sp-footer-glow\" gradientUnits=\"userSpaceOnUse\" x1=\"40.24\" y1=\"542.32\" x2=\"471.76\" y2=\"-30.32\"><stop offset=\"0\" stop-color=\"#C1E1F8\"/><stop offset=\"1\" stop-color=\"#FBFBFB\"/></linearGradient></defs><circle cx=\"256\" cy=\"256\" r=\"256\" fill=\"url(#sp-footer-glow)\"/></svg>",
+    "css": ":root {\n  --sp-footer-glow: linear-gradient(37deg, #C1E1F8 0%, #FBFBFB 100%);\n}\n\n.footer-glow {\n  width: 512px;\n  aspect-ratio: 1;\n  border-radius: 50%;\n  background: var(--sp-footer-glow);\n}",
+    "gradient": "linear-gradient(37deg, #C1E1F8 0%, #FBFBFB 100%)"
+  }
+]

@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+/* App surface tokens: light first, dark when the system or viewer asks for it. */
+:root {
+  --app-bg: #F7F8F8; --app-panel: #FFFFFF; --app-sunk: #F3F5F8;
+  --app-line: #E3E6E8; --app-line-strong: #CDD3D8;
+  --app-fg: #17191C; --app-muted: #5E6670;
+  --app-accent: #2F5B86; --app-accent-fg: #F7F8F8;
+  --app-soft: #DCE9F5; --app-soft-fg: #1F3F5E;
+  --app-check-a: #FFFFFF; --app-check-b: #EEF1F4;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --app-bg: #141518; --app-panel: #1C1E22; --app-sunk: #17191C;
+    --app-line: #2A2D33; --app-line-strong: #3A3E45;
+    --app-fg: #EEF0F2; --app-muted: #9AA3AD;
+    --app-accent: #B9D3EC; --app-accent-fg: #17191C;
+    --app-soft: #26364A; --app-soft-fg: #DCE9F5;
+    --app-check-a: #1C1E22; --app-check-b: #23262B;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --app-bg: #141518; --app-panel: #1C1E22; --app-sunk: #17191C;
+  --app-line: #2A2D33; --app-line-strong: #3A3E45;
+  --app-fg: #EEF0F2; --app-muted: #9AA3AD;
+  --app-accent: #B9D3EC; --app-accent-fg: #17191C;
+  --app-soft: #26364A; --app-soft-fg: #DCE9F5;
+  --app-check-a: #1C1E22; --app-check-b: #23262B;
+  color-scheme: dark;
+}
+
+/* Tailwind utilities: bg-panel, text-muted, border-line, bg-cloud, … */
+@theme inline {
+  --color-bg: var(--app-bg);
+  --color-panel: var(--app-panel);
+  --color-sunk: var(--app-sunk);
+  --color-line: var(--app-line);
+  --color-line-strong: var(--app-line-strong);
+  --color-fg: var(--app-fg);
+  --color-muted: var(--app-muted);
+  --color-accent: var(--app-accent);
+  --color-accent-fg: var(--app-accent-fg);
+  --color-soft: var(--app-soft);
+  --color-soft-fg: var(--app-soft-fg);
+}
+@theme {
+  /* Fixed brand colours (same in both themes) */
+  --color-cloud: #F7F8F8;
+  --color-night: #17191C;
+  --color-slate: #5E6670;
+  --color-night-muted: #9AA3AD;
+  --font-sans: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+}
+
+body {
+  margin: 0;
+  background: var(--app-bg);
+  color: var(--app-fg);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+:focus-visible { outline: 2px solid var(--app-accent); outline-offset: 2px; border-radius: 6px; }
+
+.checker {
+  background-color: var(--app-check-a);
+  background-image:
+    linear-gradient(45deg, var(--app-check-b) 25%, transparent 25%, transparent 75%, var(--app-check-b) 75%),
+    linear-gradient(45deg, var(--app-check-b) 25%, transparent 25%, transparent 75%, var(--app-check-b) 75%);
+  background-size: 20px 20px;
+  background-position: 0 0, 10px 10px;
+}
+.svg-fill svg { width: 100%; height: auto; display: block; }
+.svg-mini svg { width: 100%; height: auto; max-height: 120px; display: block; }
+
+input[type="range"] { accent-color: var(--app-accent); width: 100%; }
